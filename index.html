@@ -1,306 +1,114 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projetos Aprovados - Clube dos Tenistas da Bahia</title>
-    <style>
-        /* Estilos Gerais */
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f0f2f5;
-            color: #333;
-        }
-
-        /* Cabeçalho */
-        .header {
-            /* Alteração: Cor de fundo atualizada para o azul do manual de marca. */
-            background: #00467f;
-            color: white;
-            padding: 20px 40px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            border-bottom: 4px solid #fdb813;
-        }
-
-        .header img.logo {
-            width: 120px;
-            height: auto;
-        }
-        
-        .header h1 {
-            margin: 0;
-            font-size: 2.2em;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
-        }
-
-        /* Container do Botão */
-        .nav-button-container {
-            max-width: 1300px;
-            margin: 20px auto -15px auto;
-            text-align: right;
-            padding: 0 20px;
-        }
-
-        .btn-page2 {
-            display: inline-block;
-            padding: 12px 25px;
-            background-color: #fdb813; /* Cor de destaque amarela/dourada */
-            color: #004a91; /* Cor do texto azul escuro */
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 1em;
-            border-radius: 5px;
-            border: 2px solid #004a91;
-            transition: background-color 0.3s, color 0.3s;
-        }
-
-        .btn-page2:hover {
-            background-color: #004a91;
-            color: white;
-            cursor: pointer;
-        }
-
-        /* Conteúdo Principal */
-        .container {
-            padding: 20px;
-        }
-
-        .content-box {
-            background-color: #ffffff;
-            border: 1px solid #ddd;
-            border-radius: 8px;
-            padding: 30px;
-            margin: 20px auto;
-            max-width: 1300px;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
-
-        .content-box h2 {
-            text-align: center;
-            color: #004a91;
-            margin-bottom: 10px;
-            font-size: 1.8em;
-        }
-        
-        .content-box p {
-            text-align: center;
-            font-size: 1.1em;
-            color: #555;
-            margin-bottom: 30px;
-        }
-
-        /* Tabela de Projetos */
-        .projects-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 20px;
-        }
-
-        .projects-table th, .projects-table td {
-            border: 1px solid #ccc;
-            padding: 14px;
-            text-align: left;
-        }
-
-        .projects-table th {
-            background-color: #004a91;
-            color: white;
-            font-weight: 600;
-        }
-
-        .projects-table tr:nth-child(even) {
-            background-color: #f8f9fa;
-        }
-
-        .projects-table tr:hover {
-            background-color: #e9ecef;
-        }
-
-        /* Rodapé */
-        .footer {
-            background-color: #2c2c2c;
-            color: white;
-            text-align: center;
-            padding: 25px;
-            margin-top: 40px;
-        }
-
-        .footer p {
-            margin: 8px 0;
-        }
-        
-        .footer img.footer-logo {
-            width: 100px;
-            margin-bottom: 15px;
-        }
-    </style>
-</head>
-<body>
-
-    <header class="header">
-        <img src="ctb.png" alt="Logo Clube dos Tenistas da Bahia" class="logo">
-        <h1>Clube dos Tenistas da Bahia</h1>
-        <div></div> </header>
-
-    <div class="nav-button-container">
-        <a href="projetos-detalhados-ctb.html" class="btn-page2">Ver Detalhes Completos &rarr;</a>
-    </div>
-
-    <main class="container">
-        <div class="content-box">
-            <h2>Projetos Aptos para Captação</h2>
-            <p>Lista de projetos do <strong>CTB – Clube dos Tenistas da Bahia</strong> (CNPJ 23.146.328/0001-16) via Lei de Incentivo ao Esporte.</p>
-
-            <div style="overflow-x:auto;">
-                <table class="projects-table">
-                      <thead>
-                          <tr>
-                              <th>Nº</th>
-                              <th>Projeto</th>
-                              <th>Processo</th>
-                              <th>Valor Autorizado</th>
-                              <th>Data da Publicação</th>
-                              <th>Captação até</th>
-                          </tr>
-                      </thead>
-                      <tbody>
-                          <tr>
-                              <td>1</td>
-                              <td>Estudar na Bahia com Tênis de Mesa</td>
-                              <td>71000.042535/2020-58</td>
-                              <td>R$ 1.184.577,75</td>
-                              <td>31/08/2020</td>
-                              <td>12/08/2023</td>
-                          </tr>
-                          <tr>
-                              <td>2</td>
-                              <td>Festival Esportes Salvador</td>
-                              <td>71000.022167/2021-11</td>
-                              <td>R$ 810.889,68</td>
-                              <td>09/07/2021</td>
-                              <td>09/06/2023</td>
-                          </tr>
-                          <tr>
-                              <td>3</td>
-                              <td>Clube dos Tenistas da Bahia</td>
-                              <td>71000.052612/2021-69</td>
-                              <td>R$ 1.161.947,31</td>
-                              <td>20/08/2021</td>
-                              <td>11/08/2023</td>
-                          </tr>
-                          <tr>
-                              <td>4</td>
-                              <td>Educar com Tênis de Mesa – Ano 2</td>
-                              <td>71000.075737/2022-48</td>
-                              <td>R$ 692.029,06</td>
-                              <td>27/10/2022</td>
-                              <td>11/10/2024</td>
-                          </tr>
-                          <tr>
-                              <td>5</td>
-                              <td>Bahia com Tênis de Mesa</td>
-                              <td>71000.034584/2023-60</td>
-                              <td>R$ 184.638,37</td>
-                              <td>17/05/2023</td>
-                              <td>10/05/2025</td>
-                          </tr>
-                          <tr>
-                              <td>6</td>
-                              <td>Oficinas Educacionais de Tênis de Mesa na Bahia</td>
-                              <td>71000.060369/2023-14</td>
-                              <td>R$ 1.370.371,43</td>
-                              <td>08/09/2023</td>
-                              <td>09/08/2025</td>
-                          </tr>
-                          <tr>
-                              <td>7</td>
-                              <td>Festival de Esportes Salvador</td>
-                              <td>71000.066715/2023-78</td>
-                              <td>R$ 853.748,62</td>
-                              <td>04/10/2023</td>
-                              <td>13/09/2025</td>
-                          </tr>
-                          <tr>
-                              <td>8</td>
-                              <td>Campeonato de Futebol Amador Bolaverdão</td>
-                              <td>71000.078476/2023-07</td>
-                              <td>R$ 812.165,44</td>
-                              <td>08/11/2023</td>
-                              <td>25/10/2025</td>
-                          </tr>
-                          <tr>
-                              <td>9</td>
-                              <td>Oficinas Educacionais de Tênis em Salvador – BA</td>
-                              <td>71000.088344/2023-85</td>
-                              <td>R$ 1.400.060,00</td>
-                              <td>28/12/2023</td>
-                              <td>08/12/2025</td>
-                          </tr>
-                          <tr>
-                              <td>10</td>
-                              <td>Educar com Tênis de Mesa – Ano 3</td>
-                              <td>71000.062590/2024-98</td>
-                              <td>R$ 707.312,56</td>
-                              <td>20/12/2024</td>
-                              <td>04/12/2026</td>
-                          </tr>
-                          <tr>
-                              <td>11</td>
-                              <td>Participante do Edital LIE 2024 – Estudar em Teofilândia</td>
-                              <td>71000.040486/2024-42</td>
-                              <td>R$ 446.141,44</td>
-                              <td>13/06/2025</td>
-                              <td>29/05/2027</td>
-                          </tr>
-                          <tr>
-                              <td>12</td>
-                              <td>Participante do Edital LIE 2024 – Estudar em Simões Filho</td>
-                              <td>71000.040483/2024-17</td>
-                              <td>R$ 446.141,44</td>
-                              <td>09/07/2025</td>
-                              <td>29/05/2027</td>
-                          </tr>
-                          <tr>
-                              <td>13</td>
-                              <td>Oficinas Educacionais de Tênis em Salvador – BA (Nova Edição)</td>
-                              <td>71000.052256/2025-15</td>
-                              <td>R$ 1.422.834,56</td>
-                              <td>05/09/2025</td>
-                              <td>14/08/2027</td>
-                          </tr>
-                          <tr>
-                              <td>14</td>
-                              <td>Festival de Esportes da Bahia</td>
-                              <td>71000.055113/2025-57</td>
-                              <td>R$ 940.459,52</td>
-                              <td>05/09/2025</td>
-                              <td>14/08/2027</td>
-                          </tr>
-                          <tr>
-                              <td>15</td>
-                              <td>Participante do Edital LIE 2024 – Estudar em Barrocas</td>
-                              <td>71000.040438/2024-54</td>
-                              <td>R$ 446.141,44</td>
-                              <td>05/09/2025</td>
-                              <td>14/08/2027</td>
-                          </tr>
-                      </tbody>
-                </table>
-            </div>
-        </div>
-    </main>
-
-    <footer class="footer">
-        <img src="ctb1.png" alt="Logo Secundário CTB" class="footer-logo">
-        <p><strong>Clube dos Tenistas da Bahia</strong></p>
-        <p>Av. Octávio Mangabeira, Boca do Rio, Salvador - BA</p>
-        <p>Email: paulo@ctb-ba.com.br | ZAP: (71) 98530-4903</p>
-        <p>&copy; 2025 Clube dos Tenistas da Bahia. Todos os direitos reservados.</p>
-    </footer>
-
-</body>
-</html>
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>CTB — Projetos abertos para captação</title>
+<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,'Liberation Sans',Arial,sans-serif;background:#f4f7f4;color:#19305A}
+header{background:#19305A;color:#fff;padding:16px}nav{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px}nav a{color:#C3FE4D;text-decoration:none;font-weight:700}
+.logo{width:180px;height:120px;object-fit:contain;background:#fff;border-radius:12px;padding:6px}main{max-width:1100px;margin:auto;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}.card{background:#fff;border-radius:16px;padding:18px;box-shadow:0 2px 10px #0002}
+.bar{height:14px;background:#dde5dd;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#2BA02D;transition:width .3s}
+.btn{display:inline-block;background:#2BA02D;color:#fff;padding:12px 16px;border-radius:10px;text-decoration:none;font-weight:700;border:0;cursor:pointer;font-size:1rem}
+.btn.sec{background:#19305A}.btn.mini{padding:6px 10px;font-size:.85rem;background:#b00020}
+small{color:#555}footer{padding:20px;text-align:center}
+.aviso{background:#fff8d6;border:1px solid #e3c200;border-radius:12px;padding:12px 16px;margin:0 0 16px}
+form.aporte{border-top:1px solid #dde5dd;margin-top:14px;padding-top:12px;display:grid;gap:8px}
+form.aporte label{font-size:.9rem;font-weight:700;display:grid;gap:4px}
+form.aporte input{padding:10px;border:1px solid #b9c6b9;border-radius:8px;font-size:1rem;width:100%}
+ul.aportes{list-style:none;padding:0;margin:10px 0;display:grid;gap:6px}
+ul.aportes li{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#f4f7f4;border-radius:8px;padding:8px 10px;font-size:.92rem}
+.saldo{font-size:1.05rem}.saldo b{color:#2BA02D}</style></head><body>
+<header><img class="logo" src="logo-ctb-3d.png" alt="Logomarca CTB 3D"><h1>Projetos CTB abertos para captação</h1>
+<p>Lei Federal de Incentivo ao Esporte • Somente projetos com prazo aberto • Atualizado conforme Diário Oficial da União</p>
+<nav><a href="#projetos">Projetos</a><a href="#cotas">Cotas e contrapartidas</a><a href="#contato">Contato</a><a href="https://ctb-ba.com.br">ctb-ba.com.br</a></nav></header>
+<main><section id="projetos"><h2 id="total"></h2>
+<p class="aviso"><b>Registro manual de aporte:</b> preencha empresa, valor e data em cada projeto. O valor soma ao captado e abate do saldo a captar na hora. Os lançamentos ficam <b>salvos neste aparelho</b>; para publicar para todo mundo, toque em <b>Baixar dados.json atualizado</b> e versione o arquivo no repositório.</p>
+<p><button class="btn sec" id="baixar" type="button">Baixar dados.json atualizado</button></p>
+<div class="grid" id="cards"></div></section>
+<section id="cotas"><h2>Cotas e contrapartidas — proposta</h2><p>Faixas sugeridas: Apoio até R$ 50 mil; Bronze R$ 50–150 mil; Prata R$ 150–400 mil; Ouro acima de R$ 400 mil. Contrapartidas são definidas caso a caso, conforme plano de trabalho aprovado e regras da Lei de Incentivo ao Esporte. Esta página não promete contrapartida oficial.</p></section>
+<section id="contato"><h2>Contato</h2><p>WhatsApp: <a href="https://wa.me/5571985304903">+55 71 98530-4903</a><br>Pix: parcerias@ctb-ba.com.br<br>Site: <a href="https://ctb-ba.com.br">ctb-ba.com.br</a></p></section></main>
+<footer><small id="fonte"></small><br><small>Fonte: sistema/Liberation Sans (Montserrat não instalada no ambiente).</small></footer>
+<script>
+const fmt=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CHAVE='ctb-aportes-manuais-v1';
+let dados=null;
+const hojeISO=()=>new Date().toISOString().slice(0,10);
+const fmtData=d=>/^\d{4}-\d{2}-\d{2}$/.test(d)?new Date(d+'T12:00').toLocaleDateString('pt-BR'):d;
+function carregarLocais(){try{return JSON.parse(localStorage.getItem(CHAVE))||{}}catch(e){return{}}}
+function salvarLocais(){const mapa={};dados.projetos.forEach(p=>mapa[p.registro]=p.aportes);localStorage.setItem(CHAVE,JSON.stringify(mapa));}
+const captado=p=>p.aportes.reduce((s,a)=>s+Number(a.valor||0),0);
+function mascaraValor(input){
+  const digitos=input.value.replace(/\D/g,'');
+  if(!digitos){input.value='';input.dataset.valor='';return;}
+  const v=parseInt(digitos,10)/100;
+  input.dataset.valor=v;
+  input.value=v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+}
+function render(){
+  const hoje=new Date();
+  const abertos=dados.projetos.filter(p=>new Date(p.prazo_captacao+'T23:59:59')>=hoje);
+  document.getElementById('total').textContent=abertos.length+' projetos abertos • '+fmt(abertos.reduce((s,p)=>s+p.valor_autorizado,0))+' autorizados • '+fmt(abertos.reduce((s,p)=>s+captado(p),0))+' captados';
+  document.getElementById('cards').innerHTML=abertos.map(p=>{
+    const cap=captado(p),saldo=p.valor_autorizado-cap,pct=Math.min(100,cap/p.valor_autorizado*100);
+    const dias=Math.ceil((new Date(p.prazo_captacao)-hoje)/864e5);
+    const msg=encodeURIComponent('Olá, CTB. Quero patrocinar o projeto '+p.nome+' (registro '+p.registro+'). Podem me enviar as cotas?');
+    const lista=p.aportes.length?p.aportes.map((a,i)=>`<li><span><b>${esc(a.empresa)}</b><br>${fmt(Number(a.valor))} • ${fmtData(a.data)}</span><button class="btn mini" type="button" data-excluir="${p.registro}:${i}" title="Excluir lançamento">Excluir</button></li>`).join(''):'<li><span>Nenhum aporte registrado.</span></li>';
+    return `<article class="card"><h3>${esc(p.nome)}</h3><p><b>${esc(p.modalidade)}</b><br>${esc(p.mecanismo)}</p>
+<p>Registro ${p.registro} • Processo ${p.processo}<br>Beneficiários: ${esc(p.beneficiarios)}<br>Locais: ${esc(p.locais)}</p>
+<p><b>${fmt(p.valor_autorizado)}</b> autorizados<br>Captado: ${fmt(cap)} (${pct.toFixed(1)}%)<br><span class="saldo">Saldo a captar: <b>${fmt(Math.max(0,saldo))}</b></span><br><small>${esc(p.captado_nota||'')}</small></p>
+<div class="bar"><i style="width:${pct}%"></i></div>
+<p>Captação até ${new Date(p.prazo_captacao+'T12:00').toLocaleDateString('pt-BR')} — <b>${dias} dias restantes</b><br><small>Fonte: ${esc(p.fonte_dou)}</small></p>
+<h4>Aportes registrados</h4><ul class="aportes">${lista}</ul>
+<form class="aporte" data-registro="${p.registro}">
+<label>Empresa que realizou o aporte<input name="empresa" required placeholder="Nome da empresa"></label>
+<label>Valor do aporte (R$)<input name="valor" required inputmode="numeric" placeholder="0,00"></label>
+<label>Data do aporte<input name="data" type="date" required value="${hojeISO()}"></label>
+<button class="btn" type="submit">Registrar aporte e abater do saldo</button></form>
+<p><a class="btn" href="https://wa.me/5571985304903?text=${msg}">Patrocinar pelo WhatsApp</a></p></article>`;
+  }).join('');
+  document.querySelectorAll('form.aporte').forEach(form=>{
+    const campoValor=form.elements.valor;
+    campoValor.addEventListener('input',()=>mascaraValor(campoValor));
+    form.addEventListener('submit',ev=>{
+      ev.preventDefault();
+      const p=dados.projetos.find(x=>x.registro===form.dataset.registro);
+      const empresa=form.elements.empresa.value.trim();
+      const valor=parseFloat(campoValor.dataset.valor||'');
+      const data=form.elements.data.value;
+      if(!empresa){alert('Informe o nome da empresa que realizou o aporte.');return;}
+      if(!(valor>0)){alert('Informe um valor de aporte maior que zero.');return;}
+      if(!data){alert('Informe a data do aporte.');return;}
+      if(captado(p)+valor>p.valor_autorizado){
+        if(!confirm('Atenção: este aporte ultrapassa o valor autorizado do projeto ('+fmt(p.valor_autorizado)+'). Registrar mesmo assim?'))return;
+      }
+      p.aportes.push({empresa,valor:Math.round(valor*100)/100,data});
+      salvarLocais();render();
+    });
+  });
+  document.querySelectorAll('[data-excluir]').forEach(btn=>btn.addEventListener('click',()=>{
+    const [registro,indice]=btn.dataset.excluir.split(':');
+    const p=dados.projetos.find(x=>x.registro===registro);
+    const a=p.aportes[Number(indice)];
+    if(!confirm('Excluir o aporte de '+a.empresa+' ('+fmt(Number(a.valor))+')?'))return;
+    p.aportes.splice(Number(indice),1);
+    salvarLocais();render();
+  }));
+}
+document.getElementById('baixar').addEventListener('click',()=>{
+  if(!dados)return;
+  const saida=JSON.parse(JSON.stringify(dados));
+  saida.atualizado_em=hojeISO();
+  saida.projetos.forEach(p=>{p.valor_captado=Math.round(captado(p)*100)/100;});
+  const blob=new Blob([JSON.stringify(saida,null,2)],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='dados.json';a.click();
+  URL.revokeObjectURL(a.href);
+});
+fetch('dados.json').then(r=>r.json()).then(d=>{
+  dados=d;
+  const locais=carregarLocais();
+  dados.projetos.forEach(p=>{
+    if(!Array.isArray(p.aportes))p.aportes=p.valor_captado?[{empresa:'Aporte registrado',valor:p.valor_captado,data:'2026'}]:[];
+    if(Array.isArray(locais[p.registro]))p.aportes=locais[p.registro];
+  });
+  document.getElementById('fonte').textContent='Atualizado em '+d.atualizado_em+' • Fonte: '+d.fonte;
+  render();
+}).catch(()=>document.getElementById('cards').textContent='Abra por servidor local para carregar dados.json.');
+</script></body></html>
